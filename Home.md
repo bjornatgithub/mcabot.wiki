@@ -1,5 +1,14 @@
 Welcome to the mcabot wiki!
 
+# Summary
+software for scalable robot platform based on pi
+
+[Software Design](https://repository.genmymodel.com/bjornatgithub/mcabot)
+
+[Git Howto](https://rogerdudler.github.io/git-guide/index.de.html)
+
+May the force be with you!
+
 # Roadmap
 ## week 1
 * integrate remote modul (Avanish: Tue, Wed)
