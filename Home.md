@@ -5,6 +5,7 @@ Welcome to the mcabot wiki!
 * integrate romote modul (Avanish: Tue, Wed)
 * set up User Interface (Avanish: Do, Fry)
 * implement com (bjorn: Wed, Do, Fry)
+
 **Goal: remote controled robot with basic android app**
 
 ## week 2
