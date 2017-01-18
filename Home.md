@@ -3,7 +3,7 @@ Welcome to the mcabot wiki!
 # Summary
 software for scalable robot platform based on pi
 
-[Documentation](mcabot / Doc.pptx) 
+Documentation: mcabot/Doc.pptx
 
 [Software Design](https://repository.genmymodel.com/bjornatgithub/mcabot)
 
