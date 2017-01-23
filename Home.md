@@ -17,9 +17,9 @@ May the force be with you!
 * set up User Interface (Avanish: Do, Fry)
 * implement com (Bjorn: Wed, Do, Fry)
 
-**Goal: remote controled robot with basic android app**
-
 ## week 2
 * Android App MQTT publisher (Avanish)
 * Robo MQTT subscriber (Bjorn)
 * Integration on Wednesday
+
+**Goal: IOT controlled robot fleet using MQTT**
