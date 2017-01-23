@@ -20,4 +20,6 @@ May the force be with you!
 **Goal: remote controled robot with basic android app**
 
 ## week 2
-to be planed
+* Android App MQTT publisher (Avanish)
+* Robo MQTT subscriber (Bjorn)
+* Integration on Wednesday
